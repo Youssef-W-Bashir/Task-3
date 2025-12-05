@@ -1,0 +1,649 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    transition: all 0.5s;
+}
+
+:root {
+    --main_col: #8E51FF;
+    --bg_col: #F5F3FF;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+}
+
+.clear {
+    clear: both;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* navBar */
+nav {
+    padding-top: 10px;
+    background-color: var(--bg_col);
+    height: 75px;
+    width: 100%;
+    border-bottom: solid 2px #EBE7FF;
+    position: fixed;
+    z-index: 10;
+}
+
+nav .container .left {
+    float: left;
+}
+
+nav .container .left .nav-logo {
+    background-color: var(--main_col);
+    width: 50px;
+    padding: 5px;
+    border-radius: 10px;
+    display: inline-block;
+}
+nav .container .left div img {
+    width: 100%;
+}
+
+nav .container .left span {
+    position: absolute;
+    top: 10px;
+    margin-left: 5px;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+nav .container .right {
+    float: right;
+}
+
+nav .container .right ul {
+    list-style: none;
+    margin-top: 10px;
+}
+
+nav .container .right ul li {
+    display: inline-block;
+    margin: 0px 15px;
+    position: relative;
+}
+
+nav .container .right ul li .link {
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    padding-bottom: 5px;
+    display: block;
+    position: relative;
+}
+
+nav .container .right ul li .link:after {
+    content: "";
+    position: absolute;
+    border-bottom: solid 2px var(--main_col);
+    width: 0%;
+    height: 0.5px;
+    bottom: 0;
+    left: 0;
+    background-color: var(--main_col);
+    transition: width 0.2s;
+}
+
+nav .container .right ul li .link:hover:after {
+    width: 100%;
+}
+
+nav .container .right ul li a:hover {
+    color: #8E51FF;
+}
+
+nav .container .right ul li .f-link {
+    color: var(--main_col);
+}
+
+nav .container .right ul li .f-link::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    left: 0;
+    bottom: 0;
+    border-bottom: solid 2px;
+}
+/* navBar */
+
+/* section-one */
+.section-one {
+    padding-top: 100px;
+}
+
+.section-one .container .left {
+    float: left;
+    border: solid 1px gray;
+    border-radius: 25px;
+    padding: 20px;
+    width: 45%;
+}
+
+.section-one .container .left div {
+    position: relative;
+}
+
+.section-one .container .left div img {
+    width: 100%;
+    border-radius: 25px;
+}
+
+.section-one .container .left div span {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: var(--main_col);
+    color: white;
+    padding: 5px;
+    border-radius: 20px;
+}
+
+.section-one .container .right {
+    float: right;
+    width: 50%;
+}
+
+.section-one .container .right span {
+    margin: 0px 5px;
+    background-color: var(--main_col);
+    padding: 5px 10px;
+    color: white;
+    border-radius: 20px;
+}
+
+.section-one .container .right h1 {
+    margin-top: 25px;
+    font-size: 38px;
+}
+
+.section-one .container .right h1 span {
+    color: var(--main_col);
+    margin: 0;
+    padding: 0;
+    background: none;
+}
+
+.section-one .container .right p {
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+.section-one .container .right .price {
+    margin-top: 15px;
+}
+
+.section-one .container .right .price span {
+    margin: 0;
+    padding: 0;
+    background: none;
+    color: black;
+    font-size: 45px;
+    font-weight: 800;
+}
+
+.section-one .container .right .price del {
+    margin-left: 10px;
+    font-size: 28px;
+}
+
+.section-one .container .right .price .off {
+    font-size: 13px;
+    font-weight: 700;
+    margin-left: 10px;
+    background-color: #FFE2E2;
+    color: #E7000B;
+    padding: 5px 10px;
+}
+
+.section-one .container .right .para {
+    font-size: 18px;
+    margin: 15px 0px 30px;
+}
+
+.section-one .container .right .add-cart {
+    width: 100%;
+    background-color: var(--main_col);
+    text-align: center;
+    color: white;
+    padding: 10px;
+    margin-top: 20px;
+    border-radius: 35px;
+    font-size: 20px;
+}
+
+.section-one .container .right .add-cart img {
+    width: 25px;
+}
+
+.section-one .container .right .add-cart:hover {
+    transform: scale(1.05);
+}
+
+.section-one .container .right .add-wish {
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+    border-radius: 35px;
+    border: solid 1px gray;
+    font-size: 20px;
+}
+
+.section-one .container .right .add-wish img {
+    width: 25px;
+}
+
+.section-one .container .right .add-wish:hover {
+    transform: scale(1.05);
+}
+/* section-one */
+
+/* section-two */
+.section-two {
+    background-color: var(--bg_col);
+    margin-top: 70px;
+    height: 750px;
+}
+
+.head {
+    text-align: center;
+    padding-top: 60px;
+}
+
+.head h2 {
+    font-size: 40px;
+}
+
+.head h2 span {
+    color: var(--main_col);
+}
+
+.head p {
+    font-size: 23px;
+    margin-top: 15px;
+}
+
+.section-two .container .card {
+    width: 23%;
+    background-color: white;
+    border-radius: 25px;
+    border: solid 1px gray;
+    padding: 20px;
+    margin: 20px 10px;
+    float: left;
+}
+
+.section-two .container .card:hover img {
+    transform: scale(1.05);
+}
+
+.section-two .container .card div {
+    width: 100%;
+    position: relative;
+}
+
+.section-two .container .card div img {
+    width: 100%;
+    border-radius: 25px;
+}
+
+.section-two .container .card div span {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    font-size: 15px;
+    font-weight: 400;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 20px
+}
+
+.bg-col1 {
+    background-color: #00BBA7;
+}
+.bg-col2 {
+    background-color: #00C951;
+}
+.bg-col3 {
+    background-color: #00B8DB;
+}
+.bg-col4 {
+    background-color: #FF6900;
+}
+
+.section-two .container .card div h3 {
+    font-size: 25px;
+    margin: 5px 0px;
+}
+
+.section-two .container .card div p {
+    font-size: 20px;
+}
+
+.section-two .container .card .pr-btn {
+    margin-top: 10px;
+    padding-bottom: 45px;
+}
+
+.section-two .container .card .pr-btn p {
+    float: left;
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.section-two .container .card .pr-btn button {
+    float: right;
+    background-color: var(--main_col);
+    color: white;
+    font-size: 15px;
+    padding: 10px 15px;
+    margin-top: 5px;
+    border: none;
+    border-radius: 20px;
+}
+
+.section-two .container .btn {
+    margin: auto;
+    background-color: white;
+    color: var(--main_col);
+    border: solid 2px var(--main_col);
+    font-size: 18px;
+    padding: 10px 20px;
+    text-align: center;
+    width: 20%;
+    border-radius: 25px;
+}
+
+.section-two .container .btn:hover {
+    background-color: var(--main_col);
+    color: white;
+    border: solid 2px var(--main_col);
+}
+/* section-two */
+
+/* section-three */
+.section-three .container {
+    height: 1200px;
+    margin-bottom: 100px;
+}
+
+.section-three .container .left {
+    float: left;
+    width: 30%;
+    border: solid 1px gray;
+    border-radius: 20px;
+    margin-top: 20px;
+    padding: 20px;
+    position: sticky;
+    top: 80px;
+}
+.section-three .container .left .div-head {
+    text-align: center;
+}
+
+.section-three .container .left .div-head span {
+    font-size: 50px;
+    font-weight: 800;
+}
+
+.section-three .container .left .div-head .stars img {
+    width: 25px;
+    margin-top: 5px;
+}
+
+.section-three .container .left .div-head p {
+    font-size: 20px;
+    margin-top: 5px;
+}
+
+.section-three .container .left .min-container {
+    margin-top: 15px;
+    padding-bottom: 15px;
+    border-bottom: solid 1px gray;
+}
+
+.section-three .container .left .min-container .rows {
+    margin: 15px 0px;
+}
+
+.section-three .container .left .min-container .rows span {
+    font-size: 18px;
+}
+
+.section-three .container .left .min-container .rows img {
+    width: 15px;
+    margin-left: -4px;
+}
+
+.section-three .container .left .min-container .rows .contain {
+    width: 77%;
+    height: 15px;
+    background-color: #E5E7EB;
+    display: inline-block;
+    border-radius: 20px;
+}
+
+.range1 {
+    height: 15px;
+    width: 78%;
+    background-color: #F0B100;
+    border-radius: 20px;
+}
+.range2 {
+    height: 15px;
+    width: 15%;
+    background-color: #F0B100;
+    border-radius: 20px;
+}
+.range3 {
+    height: 15px;
+    width: 5%;
+    background-color: #F0B100;
+    border-radius: 20px;
+}
+.range4 {
+    height: 15px;
+    width: 1.5%;
+    background-color: #F0B100;
+    border-radius: 20px;
+}
+.range5 {
+    height: 15px;
+    width: 0.5%;
+    background-color: #F0B100;
+    border-radius: 20px;
+}
+
+.section-three .container .left .recommend {
+    text-align: center;
+    float: left;
+    padding: 10px;
+}
+
+.section-three .container .left .recommend span {
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.section-three .container .left .recommend p {
+    font-size: 18px;
+}
+
+.section-three .container .left .rating {
+    text-align: center;
+    float: left;
+    padding: 10px;
+}
+
+.section-three .container .left .rating span {
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.section-three .container .left .rating p {
+    font-size: 18px;
+}
+
+.section-three .container .right {
+    float: right;
+    width: 65%;
+    margin-top: 20px;
+    height: 600px;
+}
+
+.section-three .container .right .comment {
+    width: 100%;
+    border-radius: 25px;
+    border: solid 1px gray;
+    padding: 25px 15px;
+    margin-bottom: 30px;
+}
+
+.section-three .container .right .comment .left-r {
+    float: left;
+}
+
+.section-three .container .right .comment .left-r .pro-photo {
+    width: 60px;
+    border-radius: 50%;
+    border: solid 2px var(--main_col);
+    float: left;
+}
+
+.section-three .container .right .comment .left-r .cust-name {
+    float: left;
+    margin-left: 15px;
+}
+
+.section-three .container .right .comment .left-r .cust-name h4 {
+    font-size: 20px;
+}
+
+.section-three .container .right .comment .left-r .cust-name p {
+    margin-top: 5px;
+}
+
+.section-three .container .right .comment .left-r .cust-name img {
+    width: 18px;
+    margin-top: 3px;
+}
+
+.section-three .container .right .comment .left-r .cust-name span {
+    font-size: 18px;
+}
+
+.section-three .container .right .comment .right-r {
+    float: right;
+    margin-right: 15px;
+    margin-top: 10px;
+}
+
+.section-three .container .right .comment .right-r span {
+    background-color: #EDE9FE;
+    border-radius: 20px;
+    padding: 5px 10px;
+    color: var(--main_col);
+}
+
+.section-three .container .right .comment .right-r p {
+    margin-left: 25px;
+    margin-top: 10px;
+}
+
+.section-three .container .right .comment p {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.section-three .container .right .btn {
+    margin: auto;
+    background-color: white;
+    color: var(--main_col);
+    border: solid 2px var(--main_col);
+    font-size: 18px;
+    padding: 10px 20px;
+    text-align: center;
+    width: 25%;
+    border-radius: 25px;
+    background-color: var(--main_col);
+    color: white;
+}
+
+.section-three .container .right .btn:hover {
+    border: solid 2px var(--main_col);
+    background-color: white;
+    color: var(--main_col);
+}
+/* section-three */
+
+/* footer */
+footer {
+    background-color: #101828;
+    height: 300px;
+}
+
+footer .container .left {
+    width: 30%;
+    float: left;
+}
+
+footer .container .left img {
+    background-color: var(--main_col);
+    width: 60px;
+    padding: 5px;
+    border-radius: 10px;
+    display: inline-block;
+    margin-top: 70px;
+}
+
+footer .container .left span {
+    color: white;
+    font-size: 35px;
+    font-weight: 800;
+    position: relative;
+    top: -25px;
+    left: 5px;
+}
+
+footer .container .left p {
+    color: white;
+    font-size: 15px;
+}
+
+footer .container .right {
+    float: right;
+    margin-top: 70px;
+}
+
+footer .container .right .column {
+    color: white;
+    float: left;
+    margin-right: 100px;
+}
+
+footer .container .right .column h5 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+footer .container .right .column p {
+    font-size: 15px;
+    margin: 10px 0px;
+    color: rgb(165, 165, 165);
+}
+
+footer .container .right .column p:hover {
+    color: white;
+}
+/* footer */
